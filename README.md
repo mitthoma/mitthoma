@@ -6,11 +6,12 @@ I let coding agents work on real projects overnight, review what they did in the
 
 ## Work
 
-Everything here is being rebuilt. Repos show up as they ship, not before.
+Repos show up as they ship, not before.
 
 | Repo | What it is | Status |
 |---|---|---|
-| nightshift | The runner. One agent per issue, pull requests only, every run logged with what it cost. | In progress |
+| [pq-tracker](https://github.com/mitthoma/pq-tracker) | A daily scan of well-known websites: which ones accept a post-quantum key exchange, by name. Live at [pq.mitchell-codes.com](https://pq.mitchell-codes.com). | Running |
+| [nightshift](https://github.com/mitthoma/nightshift) | The runner. One agent per issue, pull requests only, every run logged with what it cost. | Running |
 
 ## Background
 
