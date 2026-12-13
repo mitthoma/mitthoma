@@ -12,6 +12,7 @@ Repos show up as they ship, not before.
 |---|---|---|
 | [pq-tracker](https://github.com/mitthoma/pq-tracker) | A daily scan of well-known websites: which ones accept a post-quantum key exchange, by name. Live at [pq.mitchell-codes.com](https://pq.mitchell-codes.com). | Running |
 | [nightshift](https://github.com/mitthoma/nightshift) | The runner. One agent per issue, pull requests only, every run logged with what it cost. | Running |
+| [datacentersnearme](https://github.com/mitthoma/datacentersnearme) | A map of every mapped U.S. data center, and how the counties around them compare with the rest on sixteen measures from federal sources. Live at [datacentersnearme.mitchell-codes.com](https://datacentersnearme.mitchell-codes.com). | Running |
 
 ## Background
 
