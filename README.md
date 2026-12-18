@@ -11,8 +11,10 @@ Repos show up as they ship, not before.
 | Repo | What it is | Status |
 |---|---|---|
 | [pq-tracker](https://github.com/mitthoma/pq-tracker) | A daily scan of well-known websites: which ones accept a post-quantum key exchange, by name. Live at [pq.mitchell-codes.com](https://pq.mitchell-codes.com). | Running |
-| [nightshift](https://github.com/mitthoma/nightshift) | The runner. One agent per issue, pull requests only, every run logged with what it cost. | Running |
+| [nightshift](https://github.com/mitthoma/nightshift) | The runner. One agent per issue, pull requests only, every run logged with what it cost and what a merged change ends up costing. | Running |
 | [datacentersnearme](https://github.com/mitthoma/datacentersnearme) | A map of every mapped U.S. data center, and how the counties around them compare with the rest on sixteen measures from federal sources. Live at [datacentersnearme.mitchell-codes.com](https://datacentersnearme.mitchell-codes.com). | Running |
+| [grounded](https://github.com/mitthoma/grounded) | Ask a question about the repos in this table. The answer is made only of exact quotes from their own docs, each shown in its source, and it declines when the docs do not say. Scored on questions it was never tuned on. Live at [grounded.mitchell-codes.com](https://grounded.mitchell-codes.com). | Running |
+| [platform](https://github.com/mitthoma/platform) | One Postgres database and one read API behind the rest. It holds the tracker's full scan history so far. The others move onto it one at a time. | Running |
 
 ## Background
 
