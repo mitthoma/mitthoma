@@ -15,6 +15,7 @@ Repos show up as they ship, not before.
 | [datacentersnearme](https://github.com/mitthoma/datacentersnearme) | A map of every mapped U.S. data center, and how the counties around them compare with the rest on sixteen measures from federal sources. Live at [datacentersnearme.mitchell-codes.com](https://datacentersnearme.mitchell-codes.com). | Running |
 | [grounded](https://github.com/mitthoma/grounded) | Ask a question about the repos in this table. The answer is made only of exact quotes from their own docs, each shown in its source, and it declines when the docs do not say. Scored on questions it was never tuned on. Live at [grounded.mitchell-codes.com](https://grounded.mitchell-codes.com). | Running |
 | [platform](https://github.com/mitthoma/platform) | One Postgres database and one read API behind the rest. It holds the tracker's full scan history so far. The others move onto it one at a time. | Running |
+| [agent-access-audit](https://github.com/mitthoma/agent-access-audit) | Reads a repository's workflow files and says where text written by an outsider can reach a coding agent, and what that agent is holding when it does. Runs over every repo in this table each morning and fails on anything high. | Running |
 
 ## Background
 
