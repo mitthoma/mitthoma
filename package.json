@@ -1,0 +1,27 @@
+{
+  "name": "mitthoma-profile",
+  "private": true,
+  "description": "Checks for the GitHub profile README",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "lint:md": "markdownlint-cli2 \"**/*.md\" \"#node_modules\"",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "test:e2e": "playwright test",
+    "render": "node -e \"import('./src/render.ts').then(m => process.stdout.write(m.renderReadme(m.readReadme())))\""
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^22.20.8",
+    "@vitest/coverage-v8": "^5.1.2",
+    "markdownlint-cli2": "^0.25.0",
+    "marked": "^18.4.2",
+    "typescript": "~5.9.3",
+    "vitest": "^5.1.2"
+  }
+}

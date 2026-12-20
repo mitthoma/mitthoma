@@ -1,0 +1,3 @@
+# Hosts that block link checkers. lychee reads this file automatically.
+^https?://([a-z]+\.)?linkedin\.com
+^https?://(www\.)?(twitter|x)\.com
