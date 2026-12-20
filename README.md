@@ -1,6 +1,6 @@
 # Mitchell Thomas
 
-Senior full-stack & AI engineer in Nashville.
+Senior full-stack & AI engineer.
 
 I let coding agents work on real projects overnight, review what they did in the morning, and publish the numbers. Two questions interest me: is the code still clean a month later, and is the setup safe to leave running. So far the answer to both is the same. Not without someone checking.
 
