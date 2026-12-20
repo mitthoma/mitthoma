@@ -1,0 +1,11 @@
+// markdownlint rules for this repo. Defaults on, with the few the profile
+// README breaks on purpose turned off.
+{
+  "default": true,
+  // Prose is written one paragraph per line; GitHub wraps it.
+  "MD013": false,
+  // Inline HTML is allowed on a GitHub profile.
+  "MD033": false,
+  // Tables use the compact |---| separator without padding.
+  "MD060": false
+}
